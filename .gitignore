@@ -1,0 +1,74 @@
+# 运行日志
+logs/
+
+# 视频缓存
+downloads/
+
+# 浏览器数据
+chrome_data/
+chrome_data_*/
+
+# 测试输出
+crawl_test_output.json
+strm_test_output*.json
+test_output*.json
+result.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Streamlit secrets（含 API Key）
+.streamlit/secrets.toml
+
+# 系统
+session.log
+
+# 启动脚本（含真实 API Key，不上传）
+start-streamlit.ps1
+start-claude.ps1
+
+# 测试/调试脚本
+_*.py
+_*.json
+_*.txt
+
+# Claude 本地配置
+.claude/
+
+# 项目 Chrome
+chrome-win64/
+
+# 数据库（含真实数据）
+data/*.db
+data/*.db-journal
+data/*.db-wal
+
+# Jupyter / notebook 缓存
+.ipynb_checkpoints/
+
+# Claude 记忆文件（个人使用）
+MEMORY.md
+memory/
+
+# 真实风格指令（闭源，不上传）
+prompts/知行派.md
+prompts/觉醒派.md
+prompts/人间清醒.md
+
+# 风格生成临时文件（闭源）
+_style_prompt_*.md
+
+# 内部设计文档
+docs/superpowers/
+
+# 二进制/敏感数据
+yt-dlp.exe
+youtube_cookies.txt
+youtube_cookies_pw.txt
+
+# 个人笔记
+commands.txt
+大V*.txt
+ids_*.json
+fix_surrogates.py
