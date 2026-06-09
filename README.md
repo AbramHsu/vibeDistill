@@ -182,13 +182,13 @@ python crawl_big_v.py <抖音主页URL>
 | ✍️ 仿写页面（app.py） | **开源** | 读取 prompts/ 目录并调 API 的界面代码 |
 | 💾 存储方案（SQLite） | **开源** | 完整 DB 结构和 CRUD |
 | 📚 文档 | **开源** | 架构文档、使用指南、部署参考 |
-| 🎨 **风格指令（prompts/*.md）** | **闭源** 🔒 | 基于数百个视频蒸馏的核心风格资产，仅通过 ECS 在线服务(https://stormwriter.allaiin1.com/)提供 |
+| 🎨 **风格指令（prompts/*.md）** | **闭源** 🔒 | 基于数百个视频蒸馏的核心风格资产，仅通过 ECS [在线服务](https://stormwriter.allaiin1.com/) 提供 |
 
 ### 为什么这样设计？
 
 风格指令是**数据资产而非代码资产** — 它们是 1000+ 小时视频、数十小时 GPU 算力、多次人工调优的成果。
 
-你可以用这个框架爬取任何大V，跑你自己的蒸馏流程，生成你自己的风格指令。但如果你想要开箱即用的高质量风格，可以使用我们的在线服务(https://stormwriter.allaiin1.com/)。
+你可以用这个框架爬取任何大V，跑你自己的蒸馏流程，生成你自己的风格指令。但如果你想要开箱即用的高质量风格，可以使用我们的[在线服务](https://stormwriter.allaiin1.com/) 。
 
 ---
 
@@ -245,7 +245,7 @@ data/*.db         # SQLite 数据库（含所有数据）
 | DeepSeek API | 观点提取 + 文案仿写 |
 | Streamlit | 本地操作界面 |
 | SQLite | 数据存储 |
-| FastAPI | ECS 在线 API 服务（闭源） |
+| FastAPI | ECS  [在线服务](https://stormwriter.allaiin1.com/) |
 
 ---
 
